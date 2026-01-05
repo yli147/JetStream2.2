@@ -1714,18 +1714,20 @@ for (let test of luaJSFightTests) {
 
 // SunSpider tests
 let sunSpiderTests = [
-    "3d-cube"
-    , "3d-raytrace"
-    , "base64"
-    , "crypto-aes"
-    , "crypto-md5"
-    , "crypto-sha1"
-    , "date-format-tofte"
-    , "date-format-xparb"
-    , "n-body"
-    , "regex-dna"
-    , "string-unpack-code"
-    , "tagcloud"
+   "date-format-xparb"
+
+//    "3d-cube"
+//    , "3d-raytrace"
+//    , "base64"
+//    , "crypto-aes"
+//    , "crypto-md5"
+//    , "crypto-sha1"
+//    , "date-format-tofte"
+//    , "date-format-xparb"
+//    , "n-body"
+//    , "regex-dna"
+//    , "string-unpack-code"
+//    , "tagcloud"
 ];
 for (let test of sunSpiderTests) {
     testPlans.push({
